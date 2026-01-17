@@ -1,5 +1,5 @@
 <section class="max-w-7xl mx-auto mt-16 px-6">
-    <h2 class="text-xl font-bold mb-6">Luxury Car Rental</h2>
+    <h2 class="text-xl font-bold mb-6">Car Categories</h2>
 
     <div class="grid grid-cols-2 md:grid-cols-6 gap-4">
         @foreach ([
